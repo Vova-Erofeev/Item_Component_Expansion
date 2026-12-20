@@ -10,17 +10,17 @@
 |-|-|
 | `%itemcomponent_<slot>:enchantments:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:count%` | Показывает количество зачарований
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:enchantments:all.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:all.id%` | Показывает все строчки со списком ID зачарований
+| `%itemcomponent_<slot>:enchantments:all.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:all.id%` | Показывает все строки со списком ID зачарований
 | `%itemcomponent_<slot>:enchantments:<index>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:0.id%` | Показывает ID зачарований
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:enchantments:all.id_and_level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:all.id_and_level%` | Показывает все строчки со списком ID и уровнем зачарований
+| `%itemcomponent_<slot>:enchantments:all.id_and_level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:all.id_and_level%` | Показывает все строки со списком ID и уровнем зачарований
 | `%itemcomponent_<slot>:enchantments:<index>.id_and_level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:0.id_and_level%` | Показывает ID с уровнем зачарований
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:enchantments:all.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:all.level%` | Показывает все строчки с уровнями зачарований
+| `%itemcomponent_<slot>:enchantments:all.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:all.level%` | Показывает все строки с уровнями зачарований
 | `%itemcomponent_<slot>:enchantments:<index>.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:0.level%` | Показывает уровень зачарования
 
 > [!NOTE]
-> `<index>` - номер строчки (нумерация начинается с 0)
+> `<index>` - номер строки (нумерация начинается с 0)
 
 ## Другое
 | Placeholder | Описание |
