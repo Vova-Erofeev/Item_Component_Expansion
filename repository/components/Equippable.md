@@ -14,12 +14,12 @@
 | `%itemcomponent_<slot>:equippable:slot%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:slot%` | Показывает слот для надевания предмета
 | `%itemcomponent_<slot>:equippable:swappable%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:swappable%` | Показывает, можно ли быстро менять экипировку из слота, используя ПКМ <br><br> `false` / `true`
 
-> [!NOTE]
-> `<index>` - номер строчки (нумерация начинается с 0)
-
 ## allowed_entities
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:equippable:allowed_entities.count%` <br><br> Пример: `%itemcomponent_mainhand:equippable:allowed_entities.count%` | Показывает количество строк с ID тех, кто может надевать предмет
+| `%itemcomponent_<slot>:equippable:allowed_entities.count%` <br><br> Пример: `%itemcomponent_mainhand:equippable:allowed_entities.count%` | Показывает количество строк с тэгом или ID тех, кто может надевать предмет
 | `%itemcomponent_<slot>:equippable:allowed_entities%` <br> `%itemcomponent_<slot>:equippable:allowed_entities.all%` <br><br> Примеры: <br> `%itemcomponent_mainhand:equippable:allowed_entities%` <br> `%itemcomponent_mainhand:equippable:allowed_entities.all%` | Показывает тэг или все строчки с ID тех, кто может надевать предмет
-| `%itemcomponent_<slot>:equippable:allowed_entities.<index>%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:allowed_entities.0%` | Показывает ID того, кто может надевать предмет
+| `%itemcomponent_<slot>:equippable:allowed_entities.<index>%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:allowed_entities.0%` | Показывает тэг или ID того, кто может надевать предмет
+
+> [!NOTE]
+> `<index>` - номер строчки (нумерация начинается с 0)
