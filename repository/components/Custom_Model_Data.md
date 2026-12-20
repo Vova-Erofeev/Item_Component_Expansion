@@ -2,7 +2,7 @@
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#custom_model_data)
 
 > [!NOTE]
-> `<index>` - номер строчки (нумерация начинается с 0)
+> `<index>` - номер строки (нумерация начинается с 0)
 
 ## colors
 | Placeholder | Описание |
