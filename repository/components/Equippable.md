@@ -28,8 +28,8 @@
 |-|-|
 | `%itemcomponent_<slot>:equippable:allowed_entities.count%` <br><br> Пример: `%itemcomponent_mainhand:equippable:allowed_entities.count%` | Показывает количество строк с тэгом или ID тех, кто может надевать предмет
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:equippable:allowed_entities%` <br> `%itemcomponent_<slot>:equippable:allowed_entities.all%` <br><br> Примеры: <br> `%itemcomponent_mainhand:equippable:allowed_entities%` <br> `%itemcomponent_mainhand:equippable:allowed_entities.all%` | Показывает тэг или все строчки с ID тех, кто может надевать предмет
+| `%itemcomponent_<slot>:equippable:allowed_entities%` <br> `%itemcomponent_<slot>:equippable:allowed_entities.all%` <br><br> Примеры: <br> `%itemcomponent_mainhand:equippable:allowed_entities%` <br> `%itemcomponent_mainhand:equippable:allowed_entities.all%` | Показывает тэг или все строки с ID тех, кто может надевать предмет
 | `%itemcomponent_<slot>:equippable:allowed_entities.<index>%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:allowed_entities.0%` | Показывает тэг или ID того, кто может надевать предмет
 
 > [!NOTE]
-> `<index>` - номер строчки (нумерация начинается с 0)
+> `<index>` - номер строки (нумерация начинается с 0)
