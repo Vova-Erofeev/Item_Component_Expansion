@@ -19,17 +19,17 @@
 |-|-|
 | `%itemcomponent_<slot>:potion_contents:custom_effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.count%` | Показывает количество эффектов
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.ambient%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.<index>.ambient%` | Показывает, должен ли эффект быть менее навязчивым на экране <br><br> `false` / `true`
+| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.ambient%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.0.ambient%` | Показывает, должен ли эффект быть менее навязчивым на экране <br><br> `false` / `true`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.amplifier%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.<index>.amplifier%` | Показывает уровень эффекта
+| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.amplifier%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.0.amplifier%` | Показывает уровень эффекта
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.duration%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.<index>.duration%` | Показывает длительность эффекта (в тиках)
+| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.duration%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.0.duration%` | Показывает длительность эффекта (в тиках)
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.<index>.id%` | Показывает ID типа эффекта
+| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.0.id%` | Показывает ID типа эффекта
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.show_icon%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.<index>.show_icon%` | Показывает, отображается ли иконка эффекта <br><br> `false` / `true`
+| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.show_icon%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.0.show_icon%` | Показывает, отображается ли иконка эффекта <br><br> `false` / `true`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.show_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.<index>.show_particles%` | Показывает, отображаются ли частицы эффекта <br><br> `false` / `true`
+| `%itemcomponent_<slot>:potion_contents:custom_effects.<index>.show_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:potion_contents:custom_effects.0.show_particles%` | Показывает, отображаются ли частицы эффекта <br><br> `false` / `true`
 
 > [!NOTE]
 > `<index>` - номер строки (нумерация начинается с 0)
