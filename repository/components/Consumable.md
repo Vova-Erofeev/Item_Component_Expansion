@@ -11,10 +11,10 @@
 | | |
 | `%itemcomponent_<slot>:consumable:sound%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:sound%` | Показывает ID звука, воспроизводящегося во время съедания предмета
 
-> [!NOTE]
+## on_consume_effects
+> [!IMPORTANT]
 > `<index>` - номер строки (нумерация начинается с 0)
 
-## on_consume_effects
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.count%` | Показывает количество строк
@@ -34,8 +34,8 @@
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.amplifier%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.amplifier%` | Показывает все строки с силой эффектов
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.amplifier%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.amplifier%` | Показывает силу эффекта
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.duration%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.duration%` | Показывает все строки с длительностью эффектов
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.duration%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.duration%` | Показывает длительность эффекта
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.duration%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.duration%` | Показывает все строки с длительностью эффектов в тиках
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.duration%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.duration%` | Показывает длительность эффекта в тиках
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.id%` | Показывает все строки с ID эффектов
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.id%` | Показывает ID эффекта
@@ -46,8 +46,8 @@
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.show_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.show_particles%` | Показывает все строки с тем, отображаются ли частицы от эффектов <br><br> `false` / `true`
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.show_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.show_particles%` | Показывает, отображаются ли частицы от эффекта <br><br> `false` / `true`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.all.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.probability%` | Показывает все строки с шансами срабатывания эффекта
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.probability%` | Показывает шанс срабатывания эффекта
+| `%itemcomponent_<slot>:consumable:on_consume_effects.all.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.probability%` | Показывает все строки с шансами срабатывания эффекта <br><br> `0.0`-`1.0`
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.probability%` | Показывает шанс срабатывания эффекта <br><br> `0.0`-`1.0`
 
 ### on_consume_effects/type/play_sound
 | Placeholder | Описание |
