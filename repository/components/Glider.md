@@ -3,4 +3,4 @@
 
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:glider%` <br><br> Пример: <br> `%itemcomponent_mainhand:glider%` | Показывает, есть ли компонент на предмете (как у элитр)
+| `%itemcomponent_<slot>:glider%` <br><br> Пример: <br> `%itemcomponent_mainhand:glider%` | Показывает, есть ли компонент на предмете (как у элитр) <br><br> ` ` / `true`
