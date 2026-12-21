@@ -5,4 +5,4 @@
 |-|-|
 | `%itemcomponent_<slot>:custom_name%` <br> `%itemcomponent_<slot>:custom_name:plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:custom_name%` <br> `%itemcomponent_mainhand:custom_name:plain%` | Показывает название предмета без форматирования
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:custom_name:minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_name:minimessage%` | Показывает название предмета с формате **MiniMessage**
+| `%itemcomponent_<slot>:custom_name:minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_name:minimessage%` | Показывает название предмета в формате **MiniMessage**
