@@ -5,7 +5,7 @@
 > `<index>` - номер строки (нумерация начинается с 0)
 
 | Placeholder | Описание |
-| --- | --- |
+|-|-|
 | `%itemcomponent_<slot>:lore:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:lore:count%` | Показывает количество строк описания предмета
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:lore%` <br> `%itemcomponent_<slot>:lore:plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:lore%` <br> `%itemcomponent_mainhand:lore:plain%` | Показывает все строки описания предмета без форматирования
