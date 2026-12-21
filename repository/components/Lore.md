@@ -1,6 +1,9 @@
 # Компонент «Lore»
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#lore)
 
+> [!NOTE]
+> `<index>` - номер строки (нумерация начинается с 0)
+
 | Placeholder | Описание |
 | --- | --- |
 | `%itemcomponent_<slot>:lore:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:lore:count%` | Показывает количество строк описания предмета
