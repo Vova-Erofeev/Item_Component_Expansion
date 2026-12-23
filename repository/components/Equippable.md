@@ -5,7 +5,7 @@
 |-|-|
 | `%itemcomponent_<slot>:equippable:asset_id%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:asset_id%` | Показывает ID модели надетого предмета
 | | |
-| `%itemcomponent_<slot>:equippable:camera_overlay%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:camera_overlay%` | Показывает ID текстуры оверлея на экране при надевании предмета (как у тыквы)
+| `%itemcomponent_<slot>:equippable:camera_overlay%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:camera_overlay%` | Показывает ID текстуры оверлея на экране при надевании предмета
 | | |
 | `%itemcomponent_<slot>:equippable:can_be_sheared%` <br><br> Пример: <br> `%itemcomponent_mainhand:equippable:can_be_sheared%` | Показывает, можно ли снять предмет, используя ножницы <br><br> `false` / `true`
 | | |
