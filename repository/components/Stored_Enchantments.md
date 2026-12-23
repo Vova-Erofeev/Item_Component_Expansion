@@ -19,7 +19,7 @@
 | `%itemcomponent_<slot>:stored_enchantments:all.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:all.id%` | Показывает все строки со списком ID зачарований
 | `%itemcomponent_<slot>:stored_enchantments:<index>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:0.id%` | Показывает ID зачарования
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:stored_enchantments:all.id_and_level%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:all.id_and_level%` | Показывает все строки с ID и уровнями зачарований
+| `%itemcomponent_<slot>:stored_enchantments%` <br> `%itemcomponent_<slot>:stored_enchantments:all.id_and_level%` <br><br> Примеры: <br> `%itemcomponent_mainhand:stored_enchantments%` <br> `%itemcomponent_mainhand:stored_enchantments:all.id_and_level%` | Показывает все строки с ID и уровнями зачарований
 | `%itemcomponent_<slot>:stored_enchantments:<index>.id_and_level%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:0.id_and_level%` | Показывает ID и уровень зачарования
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:stored_enchantments:all.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:all.level%` | Показывает все строки с уровнями зачарований
