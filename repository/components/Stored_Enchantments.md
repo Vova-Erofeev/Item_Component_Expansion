@@ -14,7 +14,7 @@
 
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:stored_enchantments:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:count%` | Показывает количество зачарований
+| `%itemcomponent_<slot>:stored_enchantments:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:count%` | Показывает количество зачарований на предмете
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:stored_enchantments:all.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:all.id%` | Показывает все строки со списком ID зачарований
 | `%itemcomponent_<slot>:stored_enchantments:<index>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:0.id%` | Показывает ID зачарования
@@ -30,6 +30,6 @@
 ## Другое
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:stored_enchantments:has.<enchantment>%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:has.power%` | Показывает, есть ли зачарование <br><br> `false` / `true`
+| `%itemcomponent_<slot>:stored_enchantments:has.<enchantment>%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:has.power%` | Показывает, есть ли зачарование на предмете <br><br> `false` / `true`
 | | |
 | `%itemcomponent_<slot>:stored_enchantments:level.<enchantment>%` <br><br> Пример: <br> `%itemcomponent_mainhand:stored_enchantments:level.power%` | Показывает уровень зачарования
