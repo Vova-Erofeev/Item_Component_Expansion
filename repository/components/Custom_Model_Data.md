@@ -1,8 +1,11 @@
 # Компонент «Custom Model Data»
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#custom_model_data)
 
-> [!NOTE]
+> [!IMPORTANT]
 > `<index>` - номер строки (нумерация начинается с 0)
+
+> [!NOTE]
+> Вместо `<index>` можно использовать `all`
 
 
 
