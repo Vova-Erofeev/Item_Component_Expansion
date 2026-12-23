@@ -15,7 +15,7 @@
 | `%itemcomponent_<slot>:custom_model_data:colors.<index>.hex%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_model_data:colors.0.hex%` | Показывает значение цвета из списка `colors` в формате **HEX**, используемое для окрашивания слоёв модели предмета в ресурспаке
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:custom_model_data:colors%` <br> `%itemcomponent_<slot>:custom_model_data:colors.all%` <br> `%itemcomponent_<slot>:custom_model_data:colors.all.rgb%` <br><br> Примеры: <br> `%itemcomponent_mainhand:custom_model_data:colors%` <br> `%itemcomponent_mainhand:custom_model_data:colors.all%` <br> `%itemcomponent_mainhand:custom_model_data:colors.all.rgb%` | Показывает все значения цветов из списка `colors` в формате **RGB**, используемые для окрашивания слоёв модели предмета в ресурспаке
-| `%itemcomponent_<slot>:custom_model_data:colors.<index>%` <br> `%itemcomponent_<slot>:custom_model_data:colors.<index>.rgb%` <br><br> Примеры: <br> `%itemcomponent_mainhand:custom_model_data:colors.0%` <br> `%itemcomponent_mainhand:custom_model_data:colors.0.rgb%` | Показывает все значения цветов из списка `colors` в формате **RGB**, используемые для окрашивания слоёв модели предмета в ресурспаке
+| `%itemcomponent_<slot>:custom_model_data:colors.<index>%` <br> `%itemcomponent_<slot>:custom_model_data:colors.<index>.rgb%` <br><br> Примеры: <br> `%itemcomponent_mainhand:custom_model_data:colors.0%` <br> `%itemcomponent_mainhand:custom_model_data:colors.0.rgb%` | Показывает значение цвета из списка `colors` в формате **RGB**, используемые для окрашивания слоёв модели предмета в ресурспаке
 
 
 
