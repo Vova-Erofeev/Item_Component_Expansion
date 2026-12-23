@@ -25,7 +25,7 @@
 | `%itemcomponent_<slot>:consumable:on_consume_effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.count%` | Показывает количество строк
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.type%` | Показывает все строки с типом эффектов при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly`
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.type%` | Показывает тип эффекта при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly`
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index>.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.type%` | Показывает тип эффекта при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly`
 
 
 
@@ -33,7 +33,7 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.sound%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.sound%` | Показывает все строки с ID звуков, воспроизводящихся при съедании предмета
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.sound%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.sound%` | Показывает ID звука, воспроизводящегося при съедании предмета
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index>.sound%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.sound%` | Показывает ID звука, воспроизводящегося при съедании предмета
 
 
 
@@ -41,7 +41,7 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.remove_effects%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.remove_effects%` | Показывает все строки с ID эффектов, снимающихся при съедании предмета
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.remove_effects%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.remove_effects%` | Показывает ID эффектов, снимающихся при съедании предмета
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index>.remove_effects%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.remove_effects%` | Показывает ID эффектов, снимающихся при съедании предмета
 
 
 
@@ -49,7 +49,7 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.diameter%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.all.diameter%` | Показывает все строки с диаметрами, в пределах которых можно телепортироваться при съедании предмета
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.diameter%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.diameter%` | Показывает диаметр, в пределах которого можно телепортироваться при съедании предмета
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index>.diameter%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.diameter%` | Показывает диаметр, в пределах которого можно телепортироваться при съедании предмета
 
 
 
@@ -60,10 +60,10 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.effects.count%` | Показывает все строки с количеством применяемых эффектов
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.count%` | Показывает количество применяемых эффектов
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index>.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.count%` | Показывает количество применяемых эффектов
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.probability%` | Показывает все строки с шансами срабатывания эффекта <br><br> `0.0`-`1.0`
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.probability%` | Показывает шанс срабатывания эффекта <br><br> `0.0`-`1.0`
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index>.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.probability%` | Показывает шанс срабатывания эффекта <br><br> `0.0`-`1.0`
 
 
 
