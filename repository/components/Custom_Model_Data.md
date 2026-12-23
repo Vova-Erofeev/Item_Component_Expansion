@@ -27,7 +27,7 @@
 |-|-|
 | `%itemcomponent_<slot>:custom_model_data:flags.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_model_data:flags.count%` | Показывает количество строк со значениями `false` или `true` из списка `flags`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:custom_model_data:flags%` <br> `%itemcomponent_<slot>:custom_model_data:flags.all%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_model_data:flags%` <br> `%itemcomponent_mainhand:custom_model_data:flags.all%` | Показывает все значения `false` или `true` из списка `flags`, используемые для переключения состояний модели в ресурспаке
+| `%itemcomponent_<slot>:custom_model_data:flags%` <br> `%itemcomponent_<slot>:custom_model_data:flags.all%` <br><br> Примеры: <br> `%itemcomponent_mainhand:custom_model_data:flags%` <br> `%itemcomponent_mainhand:custom_model_data:flags.all%` | Показывает все значения `false` или `true` из списка `flags`, используемые для переключения состояний модели в ресурспаке
 | `%itemcomponent_<slot>:custom_model_data:flags.<index>%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_model_data:flags.0%` | Показывает значение `false` или `true` из списка `flags`, используемое для переключения состояний модели в ресурспаке
 
 
