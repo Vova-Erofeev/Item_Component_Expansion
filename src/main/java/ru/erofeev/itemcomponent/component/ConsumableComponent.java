@@ -5,8 +5,6 @@ import io.papermc.paper.datacomponent.item.Consumable;
 import io.papermc.paper.datacomponent.item.consumable.ConsumeEffect;
 import io.papermc.paper.registry.set.RegistryKeySet;
 import io.papermc.paper.registry.tag.Tag;
-import org.bukkit.NamespacedKey;
-import org.bukkit.Registry;
 import org.bukkit.Sound;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.potion.PotionEffect;
@@ -93,7 +91,7 @@ public class ConsumableComponent implements ComponentHandler {
 
     private boolean isValidConsumeEffectField(String target) {
         return switch (target) {
-            case "type", "probability", "sound", "remove_effects", "diameter", "effects.count" -> true;
+            case "diameter", "effects.count", "probability", "remove_effects", "sound", "type" -> true;
             default -> {
                 if (!target.startsWith("effects.")) {
                     yield false;
@@ -210,8 +208,6 @@ public class ConsumableComponent implements ComponentHandler {
     }
 
     private String soundToString(@Nullable Sound sound) {
-        if (sound == null) return "";
-        NamespacedKey key = Registry.SOUNDS.getKey(sound);
-        return key != null ? key.asString() : "";
+        return sound != null ? sound.location().asString() : "";
     }
 }
