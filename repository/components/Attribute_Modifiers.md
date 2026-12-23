@@ -11,6 +11,9 @@
 > [!IMPORTANT]
 > `<index>` - номер строки (нумерация начинается с 0)
 
+> [!NOTE]
+> Вместо `<index>` можно использовать `all`
+
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:attribute_modifiers:all.amount%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.amount%` | Показывает все строки с числовыми значениями модификаторов
