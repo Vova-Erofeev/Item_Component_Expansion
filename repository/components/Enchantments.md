@@ -6,6 +6,12 @@
 > - с префиксом. Например, `minecraft:power`
 > - без префикса. Например, `power`
 
+> [!IMPORTANT]
+> `<index>` - номер строки (нумерация начинается с 0)
+
+> [!NOTE]
+> Вместо `<index>` можно использовать `all`
+
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:enchantments:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:count%` | Показывает количество зачарований
@@ -19,8 +25,7 @@
 | `%itemcomponent_<slot>:enchantments:all.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:all.level%` | Показывает все строки с уровнями зачарований
 | `%itemcomponent_<slot>:enchantments:<index>.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:0.level%` | Показывает уровень зачарования
 
-> [!NOTE]
-> `<index>` - номер строки (нумерация начинается с 0)
+
 
 ## Другое
 | Placeholder | Описание |
