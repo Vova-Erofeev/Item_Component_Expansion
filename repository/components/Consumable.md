@@ -122,7 +122,7 @@
 
 
 
-**on_consume_effects/type/apply_effects/show_icon**
+**on_consume_effects/type/apply_effects/show_particles**
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.effects.all.show_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.effects.all.show_particles%` | Показывает все строки с тем, отображаются ли частицы от эффектов <br><br> `false` / `true`
