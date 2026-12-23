@@ -54,9 +54,6 @@
 
 
 ### on_consume_effects/type/apply_effects
-> [!NOTE]
-> Вместо `<index_1>` и `<index_2>` можно использовать `all`
-
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.effects.count%` | Показывает все строки с количеством применяемых эффектов
@@ -68,6 +65,9 @@
 
 
 **on_consume_effects/type/apply_effects/ambient**
+> [!NOTE]
+> Вместо `<index_1>` и `<index_2>` можно использовать `all`
+
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.effects.all.ambient%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.effects.all.ambient%` | Показывает все строки с тем, должны ли эффекты быть менее навязчивыми на экране <br><br> `false` / `true`
