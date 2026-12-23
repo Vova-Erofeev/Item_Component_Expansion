@@ -1,7 +1,7 @@
 # Компонент «Lore»
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#lore)
 
-> [!NOTE]
+> [!IMPORTANT]
 > `<index>` - номер строки (нумерация начинается с 0)
 
 | Placeholder | Описание |
@@ -13,4 +13,3 @@
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:lore:minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:lore:minimessage%` | Показывает все строки описания предмета в формате **MiniMessage**
 | `%itemcomponent_<slot>:lore:minimessage.<index>%` <br><br> Пример: <br> `%itemcomponent_mainhand:lore:minimessage.0%` | Показывает строку описания предмета в формате **MiniMessage**
-
