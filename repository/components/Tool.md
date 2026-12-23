@@ -3,15 +3,20 @@
 
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:tool:can_destroy_blocks_in_creative%` <br><br> Пример: <br> `%itemcomponent_mainhand:tool:can_destroy_blocks_in_creative%` | Показывает, могут ли игроки в Творческом режиме разрушать блоки, используя инструмент
+| `%itemcomponent_<slot>:tool:can_destroy_blocks_in_creative%` <br><br> Пример: <br> `%itemcomponent_mainhand:tool:can_destroy_blocks_in_creative%` | Показывает, можно ли в Творческом режиме разрушать блоки, используя инструмент
 | | |
 | `%itemcomponent_<slot>:tool:damage_per_block%` <br><br> Пример: <br> `%itemcomponent_mainhand:tool:damage_per_block%` | Показывает количество прочности, отнимаемую у инструмента за разрушение блока
 | | |
 | `%itemcomponent_<slot>:tool:default_mining_speed%` <br><br> Пример: <br> `%itemcomponent_mainhand:tool:default_mining_speed%` | Показывает изначальную скорость копания инструмента
 
+
+
 ## rules
 > [!IMPORTANT]
 > `<index>` - номер строки (нумерация начинается с 0)
+
+> [!NOTE]
+> Вместо `<index>` можно использовать `all`
 
 | Placeholder | Описание |
 |-|-|
