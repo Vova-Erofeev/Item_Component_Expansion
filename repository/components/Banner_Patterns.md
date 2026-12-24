@@ -1,28 +1,28 @@
-# Компонент «Banner Patterns»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#banner_patterns)
+# Component «Banner Patterns»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#banner_patterns)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:banner_patterns:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:banner_patterns:count%` | Показывает количество слоёв узоров на флаге или щите
+| `%itemcomponent_<slot>:banner_patterns:count%` | `%itemcomponent_mainhand:banner_patterns:count%`
 
 
 
 ## color
 > [!IMPORTANT]
-> `<index>` - номер строки (нумерация начинается с 0)
+> `<index>` - line number (numbering starts from `0`)
 
 > [!NOTE]
-> Вместо `<index>` можно использовать `all`
+> Instead of `<index>` can use `all`
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:banner_patterns:all.color%` <br><br> Пример: <br> `%itemcomponent_mainhand:banner_patterns:all.color%` | Показывает весь список цветов всех слоёв узоров
-| `%itemcomponent_<slot>:banner_patterns:<index>.color%` <br><br> Пример: <br> `%itemcomponent_mainhand:banner_patterns:0.color%` | Показывает цвет слоя узора
+| `%itemcomponent_<slot>:banner_patterns:all.color%` | `%itemcomponent_mainhand:banner_patterns:all.color%`
+| `%itemcomponent_<slot>:banner_patterns:<index>.color%` | `%itemcomponent_mainhand:banner_patterns:0.color%`
 
 
 
 ## pattern
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:banner_patterns:all.pattern%` <br><br> Пример: <br> `%itemcomponent_mainhand:banner_patterns:all.pattern%` | Показывает весь список ID всех узоров
-| `%itemcomponent_<slot>:banner_patterns:<index>.pattern%` <br><br> Пример: <br> `%itemcomponent_mainhand:banner_patterns:0.pattern%` | Показывает ID узора
+| `%itemcomponent_<slot>:banner_patterns:all.pattern%` | `%itemcomponent_mainhand:banner_patterns:all.pattern%`
+| `%itemcomponent_<slot>:banner_patterns:<index>.pattern%` | `%itemcomponent_mainhand:banner_patterns:0.pattern%`
