@@ -1,30 +1,29 @@
-# Компонент «Block State»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#block_state)
+# Component «Block State»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#block_state)
 
 > [!IMPORTANT]
-> `<index>` - номер строки (нумерация начинается с 0)
+> `<index>` - line number (numbering starts from `0`)
 
 > [!NOTE]
-> Вместо `<index>` можно использовать `all`
+> Instead of `<index>` can use `all`
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:block_state:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:count%` | Показывает количество свойств состояния у блока
+| `%itemcomponent_<slot>:block_state:count%` | `%itemcomponent_mainhand:block_state:count%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:block_state:all.key%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:all.key%` | Показывает список названий всех свойств у блока
-| `%itemcomponent_<slot>:block_state:<index>.key%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:0.key%` | Показывает название свойства
+| `%itemcomponent_<slot>:block_state:all.key%` | `%itemcomponent_mainhand:block_state:all.key%`
+| `%itemcomponent_<slot>:block_state:<index>.key%` | `%itemcomponent_mainhand:block_state:0.key%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:block_state%` <br> `%itemcomponent_<slot>:block_state:all.key_and_value%` <br><br> Примеры: <br> `%itemcomponent_mainhand:block_state%` <br> `%itemcomponent_mainhand:block_state:all.key_and_value%` | Показывает список всех свойств и их значений у блока
-| `%itemcomponent_<slot>:block_state:<index>.key_and_value%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:0.key_and_value%` | Показывает название и значение свойства
+| `%itemcomponent_<slot>:block_state%` <br> `%itemcomponent_<slot>:block_state:all.key_and_value%` | `%itemcomponent_mainhand:block_state%` <br> `%itemcomponent_mainhand:block_state:all.key_and_value%`
+| `%itemcomponent_<slot>:block_state:<index>.key_and_value%` | `%itemcomponent_mainhand:block_state:0.key_and_value%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:block_state:all.value%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:all.value%` | Показывает список значений всех свойств у блока
-| `%itemcomponent_<slot>:block_state:<index>.value%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:0.value%` | Показывает значение свойства
+| `%itemcomponent_<slot>:block_state:all.value%` | `%itemcomponent_mainhand:block_state:all.value%`
+| `%itemcomponent_<slot>:block_state:<index>.value%` | `%itemcomponent_mainhand:block_state:0.value%`
 
 
 
-## Другое
-| Placeholder | Описание |
+## Other
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:block_state:has.<property>%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:has.facing%` | Проверяет, есть ли свойство в компоненте <br><br> `false` / `true`
-| | |
-| `%itemcomponent_<slot>:block_state:value.<property>%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:value.facing%` | Показывает значение свойства по его имени
+| `%itemcomponent_<slot>:block_state:has.<property>%` | `%itemcomponent_mainhand:block_state:has.facing%`
+| `%itemcomponent_<slot>:block_state:value.<property>%` | `%itemcomponent_mainhand:block_state:value.facing%`
