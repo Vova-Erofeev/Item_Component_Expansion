@@ -1,6 +1,6 @@
-# Компонент «Repair Cost»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#repair_cost)
+# Component «Repair Cost»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#repair_cost)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:repair_cost%` <br><br> Пример: <br> `%itemcomponent_mainhand:repair_cost%` | Показывает количество уровней опыта, добавляемых к базовой стоимости при переименовании, ремонте или объединении предмета в наковальне
+| `%itemcomponent_<slot>:repair_cost%` | `%itemcomponent_mainhand:repair_cost%`
