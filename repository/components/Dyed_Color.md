@@ -1,8 +1,8 @@
-# Компонент «Dyed Color»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#dyed_color)
+# Component «Dyed Color»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#dyed_color)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:dyed_color%` <br> `%itemcomponent_<slot>:dyed_color:rgb%` <br><br> Примеры: <br> `%itemcomponent_mainhand:dyed_color%` <br> `%itemcomponent_mainhand:dyed_color:rgb%` | Показывает значение цвета в формате **RGB**
+| `%itemcomponent_<slot>:dyed_color%` <br> `%itemcomponent_<slot>:dyed_color:rgb%` | `%itemcomponent_mainhand:dyed_color%` <br> `%itemcomponent_mainhand:dyed_color:rgb%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:dyed_color:hex%` <br><br> Пример: <br> `%itemcomponent_mainhand:dyed_color:hex%` | Показывает значение цвета в формате **HEX**
+| `%itemcomponent_<slot>:dyed_color:hex%` | `%itemcomponent_mainhand:dyed_color:hex%`
