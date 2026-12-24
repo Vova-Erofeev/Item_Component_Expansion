@@ -1,10 +1,8 @@
-# Компонент «Profile»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#profile)
+# Component «Profile»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#profile)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:profile:dynamic%` <br><br> Пример: <br> `%itemcomponent_mainhand:profile:dynamic%` | Показывает, динамический ли профиль у головы <br><br> `false` / `true`
-| | |
-| `%itemcomponent_<slot>:profile:name%` <br><br> Пример: <br> `%itemcomponent_mainhand:profile:name%` | Показывает никнейм владельца головы
-| | |
-| `%itemcomponent_<slot>:profile:uuid%` <br><br> Пример: <br> `%itemcomponent_mainhand:profile:uuid%` | Показывает UUID владельца головы
+| `%itemcomponent_<slot>:profile:dynamic%` | `%itemcomponent_mainhand:profile:dynamic%`
+| `%itemcomponent_<slot>:profile:name%` | `%itemcomponent_mainhand:profile:name%`
+| `%itemcomponent_<slot>:profile:uuid%` | `%itemcomponent_mainhand:profile:uuid%`
