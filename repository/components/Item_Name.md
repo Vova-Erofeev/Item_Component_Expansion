@@ -1,8 +1,8 @@
-# Компонент «Item Name»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#item_name)
+# Component «Item Name»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#item_name)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:item_name%` <br> `%itemcomponent_<slot>:item_name:plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:item_name%` <br> `%itemcomponent_mainhand:item_name:plain%` | Показывает название предмета без форматирования
+| `%itemcomponent_<slot>:item_name%` <br> `%itemcomponent_<slot>:item_name:plain%` | `%itemcomponent_mainhand:item_name%` <br> `%itemcomponent_mainhand:item_name:plain%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:item_name:minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:item_name:minimessage%` | Показывает название предмета в формате **MiniMessage**
+| `%itemcomponent_<slot>:item_name:minimessage%` | `%itemcomponent_mainhand:item_name:minimessage%`
