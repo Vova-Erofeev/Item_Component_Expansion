@@ -1,6 +1,6 @@
-# Компонент «Max Stack Size»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#max_stack_size)
+# Component «Max Stack Size»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#max_stack_size)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:max_stack_size%` <br><br> Пример: <br> `%itemcomponent_mainhand:max_stack_size%` | Показывает максимальное стаканье предмета
+| `%itemcomponent_<slot>:max_stack_size%` | `%itemcomponent_mainhand:max_stack_size%`
