@@ -1,10 +1,10 @@
-# Компонент «Damage»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#damage)
+# Component «Damage»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#damage)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:damage%` <br><br> Пример: <br> `%itemcomponent_mainhand:damage%` | Показывает, сколько прочности потрачено на предмете
-| `%itemcomponent_<slot>:damage:percent%` <br><br> Пример: <br> `%itemcomponent_mainhand:damage:percent%` | Показывает, сколько процентов прочности потрачено на предмете
+| `%itemcomponent_<slot>:damage%` | `%itemcomponent_mainhand:damage%`
+| `%itemcomponent_<slot>:damage:percent%` | `%itemcomponent_mainhand:damage:percent%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:damage:remaining%` <br><br> Пример: <br> `%itemcomponent_mainhand:damage:remaining%` | Показывает, сколько прочности осталось на предмете
-| `%itemcomponent_<slot>:damage:remaining_percent%` <br><br> Пример: <br> `%itemcomponent_mainhand:damage:remaining_percent%` | Показывает, сколько процентов прочности осталось на предмете
+| `%itemcomponent_<slot>:damage:remaining%` | `%itemcomponent_mainhand:damage:remaining%`
+| `%itemcomponent_<slot>:damage:remaining_percent%` | `%itemcomponent_mainhand:damage:remaining_percent%`
