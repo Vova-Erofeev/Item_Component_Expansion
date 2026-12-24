@@ -1,6 +1,6 @@
-# Компонент «Unbreakable»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#unbreakable)
+# Component «Unbreakable»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#unbreakable)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:unbreakable%` <br><br> Пример: <br> `%itemcomponent_mainhand:unbreakable%` | Показывает, является ли предмет неразрушаемым <br><br> ` ` / `true`
+| `%itemcomponent_<slot>:unbreakable%` | `%itemcomponent_mainhand:unbreakable%`
