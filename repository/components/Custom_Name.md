@@ -1,8 +1,8 @@
-# Компонент «Custom Name»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#custom_name)
+# Component «Custom Name»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#custom_name)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:custom_name%` <br> `%itemcomponent_<slot>:custom_name:plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:custom_name%` <br> `%itemcomponent_mainhand:custom_name:plain%` | Показывает название предмета без форматирования
+| `%itemcomponent_<slot>:custom_name%` <br> `%itemcomponent_<slot>:custom_name:plain%` | `%itemcomponent_mainhand:custom_name%` <br> `%itemcomponent_mainhand:custom_name:plain%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:custom_name:minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_name:minimessage%` | Показывает название предмета в формате **MiniMessage**
+| `%itemcomponent_<slot>:custom_name:minimessage%` | `%itemcomponent_mainhand:custom_name:minimessage%`
