@@ -1,72 +1,72 @@
-# Компонент «Attribute Modifiers»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#attribute_modifiers)
+# Component «Attribute Modifiers»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#attribute_modifiers)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:count%` | Показывает количество модификаторов на предмете
+| `%itemcomponent_<slot>:attribute_modifiers:count%` | `%itemcomponent_mainhand:attribute_modifiers:count%`
 
 
 
 ## amount
 > [!IMPORTANT]
-> `<index>` - номер строки (нумерация начинается с 0)
+> `<index>` - line number (numbering starts from `0`)
 
 > [!NOTE]
-> Вместо `<index>` можно использовать `all`
+> Instead of `<index>` can use `all`
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.amount%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.amount%` | Показывает все строки с числовыми значениями модификаторов
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.amount%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.amount%` | Показывает числовое значение модификатора
+| `%itemcomponent_<slot>:attribute_modifiers:all.amount%` | `%itemcomponent_mainhand:attribute_modifiers:all.amount%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.amount%` | `%itemcomponent_mainhand:attribute_modifiers:0.amount%`
 
 
 
 ## id
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.id%` | Показывает все строки с уникальными ID модификаторов
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.id%` | Показывает уникальный ID модификатора
+| `%itemcomponent_<slot>:attribute_modifiers:all.id%` | `%itemcomponent_mainhand:attribute_modifiers:all.id%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.id%` | `%itemcomponent_mainhand:attribute_modifiers:0.id%`
 
 
 
 ## operation
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.operation%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.operation%` | Показывает все строки с типами операций модификаторов <br><br> `add_multiplied_base`, `add_multiplied_total`, `add_value`
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.operation%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.operation%` | Показывает тип операции модификатора <br><br> `add_multiplied_base`, `add_multiplied_total`, `add_value`
+| `%itemcomponent_<slot>:attribute_modifiers:all.operation%` | `%itemcomponent_mainhand:attribute_modifiers:all.operation%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.operation%` | `%itemcomponent_mainhand:attribute_modifiers:0.operation%`
 
 
 
 ## slot
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.slot%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.slot%` | Показывает все строки со слотами модификаторов
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.slot%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.slot%` | Показывает слот модификатора
+| `%itemcomponent_<slot>:attribute_modifiers:all.slot%` | `%itemcomponent_mainhand:attribute_modifiers:all.slot%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.slot%` | `%itemcomponent_mainhand:attribute_modifiers:0.slot%`
 
 
 
 ## type
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.type%` | Показывает все строки с типами модификаторов
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.type%` | Показывает тип модификатора
+| `%itemcomponent_<slot>:attribute_modifiers:all.type%` | `%itemcomponent_mainhand:attribute_modifiers:all.type%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.type%` | `%itemcomponent_mainhand:attribute_modifiers:0.type%`
 
 
 
 ## display
 ### type
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.display.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.type%` | Показывает все строки с режимами отображения модификаторов <br><br> `default`, `hidden`, `override`
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.type%` | Показывает режим отображения модификатора <br><br> `default`, `hidden`, `override`
+| `%itemcomponent_<slot>:attribute_modifiers:all.display.type%` | `%itemcomponent_mainhand:attribute_modifiers:all.display.type%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.type%` | `%itemcomponent_mainhand:attribute_modifiers:0.display.type%`
 
 
 
 ### value
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:all.display.value_plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value_plain%` | Показывает все строки с текстом модификаторов без форматирования (если режим `override`)
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value_plain%` | Показывает текст модификатора без форматирования (если режим `override`)
+| `%itemcomponent_<slot>:attribute_modifiers:all.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:all.display.value_plain%` | `%itemcomponent_mainhand:attribute_modifiers:all.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value_plain%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_plain%` | `%itemcomponent_mainhand:attribute_modifiers:0.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value_plain%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:attribute_modifiers:all.display.value_minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value_minimessage%` | Показывает все строки с текстом модификаторов в формате **MiniMessage** (если режим `override`)
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value_minimessage%` | Показывает текст модификатора в формате **MiniMessage** (если режим `override`)
+| `%itemcomponent_<slot>:attribute_modifiers:all.display.value_minimessage%` | `%itemcomponent_mainhand:attribute_modifiers:all.display.value_minimessage%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_minimessage%` | `%itemcomponent_mainhand:attribute_modifiers:0.display.value_minimessage%`
