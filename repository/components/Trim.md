@@ -1,8 +1,7 @@
-# Компонент «Trim»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#trim)
+# Component «Trim»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#trim)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:trim:material%` <br><br> Пример: <br> `%itemcomponent_mainhand:trim:material%` | Показывает ID материала отделки на предмете
-|ㅤ|ㅤ|
-| `%itemcomponent_<slot>:trim:pattern%` <br><br> Пример: <br> `%itemcomponent_mainhand:trim:pattern%` | Показывает ID шаблона отделки на предмете
+| `%itemcomponent_<slot>:trim:material%` | `%itemcomponent_mainhand:trim:material%`
+| `%itemcomponent_<slot>:trim:pattern%` | `%itemcomponent_mainhand:trim:pattern%`
