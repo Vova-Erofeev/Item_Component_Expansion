@@ -1,15 +1,15 @@
-# Компонент «Lore»
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#lore)
+# Component «Lore»
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#lore)
 
 > [!IMPORTANT]
-> `<index>` - номер строки (нумерация начинается с 0)
+> `<index>` - line number (numbering starts from `0`)
 
-| Placeholder | Описание |
+| Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:lore:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:lore:count%` | Показывает количество строк описания предмета
+| `%itemcomponent_<slot>:lore:count%` | `%itemcomponent_mainhand:lore:count%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:lore%` <br> `%itemcomponent_<slot>:lore:plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:lore%` <br> `%itemcomponent_mainhand:lore:plain%` | Показывает все строки описания предмета без форматирования
-| `%itemcomponent_<slot>:lore:<index>%` <br> `%itemcomponent_<slot>:lore:plain.<index>%` <br><br> Примеры: <br> `%itemcomponent_mainhand:lore:0%` <br> `%itemcomponent_mainhand:lore:plain.0%` | Показывает строку описания предмета без форматирования
+| `%itemcomponent_<slot>:lore%` <br> `%itemcomponent_<slot>:lore:plain%` | `%itemcomponent_mainhand:lore%` <br> `%itemcomponent_mainhand:lore:plain%`
+| `%itemcomponent_<slot>:lore:<index>%` <br> `%itemcomponent_<slot>:lore:plain.<index>%` | `%itemcomponent_mainhand:lore:0%` <br> `%itemcomponent_mainhand:lore:plain.0%`
 |ㅤ|ㅤ|
-| `%itemcomponent_<slot>:lore:minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:lore:minimessage%` | Показывает все строки описания предмета в формате **MiniMessage**
-| `%itemcomponent_<slot>:lore:minimessage.<index>%` <br><br> Пример: <br> `%itemcomponent_mainhand:lore:minimessage.0%` | Показывает строку описания предмета в формате **MiniMessage**
+| `%itemcomponent_<slot>:lore:minimessage%` | `%itemcomponent_mainhand:lore:minimessage%`
+| `%itemcomponent_<slot>:lore:minimessage.<index>%` | `%itemcomponent_mainhand:lore:minimessage.0%`
