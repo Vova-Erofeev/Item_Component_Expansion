@@ -1,7 +1,7 @@
 # Component «Enchantments»
 For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#enchantments)
 
-> [!NOTE]
+> [!TIP]
 > Enchantments can be entered in two ways:
 > - with a prefix. Example, `minecraft:power`
 > - with a prefix. Example, `power`
