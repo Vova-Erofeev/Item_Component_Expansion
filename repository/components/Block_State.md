@@ -1,6 +1,12 @@
 # Компонент «Block State»
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#block_state)
 
+> [!IMPORTANT]
+> `<index>` - номер строки (нумерация начинается с 0)
+
+> [!NOTE]
+> Вместо `<index>` можно использовать `all`
+
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:block_state:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:count%` | Показывает количество свойств состояния у блока
@@ -13,6 +19,8 @@
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:block_state:all.value%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:all.value%` | Показывает список значений всех свойств у блока
 | `%itemcomponent_<slot>:block_state:<index>.value%` <br><br> Пример: <br> `%itemcomponent_mainhand:block_state:0.value%` | Показывает значение свойства
+
+
 
 ## Другое
 | Placeholder | Описание |
