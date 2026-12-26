@@ -27,5 +27,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 ## Other
 | Placeholder | Example |
 |-|-|
+| `%itemcomponent_<slot>:container:empty_count%` | `%itemcomponent_mainhand:container:empty_count%`
 | `%itemcomponent_<slot>:container:occupied_count%` | `%itemcomponent_mainhand:container:occupied_count%`
+|ㅤ|ㅤ|
 | `%itemcomponent_<slot>:container:total_amount%` | `%itemcomponent_mainhand:container:total_amount%`
