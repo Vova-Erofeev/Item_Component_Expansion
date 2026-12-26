@@ -63,7 +63,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 
 **on_consume_effects/type/apply_effects/ambient**
 > [!NOTE]
-> Instead of `<index_1>` и `<index_2>` can use `all`
+> Instead of `<index_1>` and `<index_2>` can use `all`
 
 | Placeholder | Example |
 |-|-|
