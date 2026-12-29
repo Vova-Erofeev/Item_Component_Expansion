@@ -5,15 +5,15 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:attribute_modifiers:count%` | `%itemcomponent_mainhand:attribute_modifiers:count%`
 
-
-
-## amount
 > [!IMPORTANT]
 > `<index>` - line number (numbering starts from `0`)
 
 > [!NOTE]
 > Instead of `<index>` can use `all`
 
+
+
+## amount
 | Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:attribute_modifiers:all.amount%` | `%itemcomponent_mainhand:attribute_modifiers:all.amount%`
@@ -59,7 +59,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:attribute_modifiers:all.display.type%` | `%itemcomponent_mainhand:attribute_modifiers:all.display.type%`
 | `%itemcomponent_<slot>:attribute_modifiers:<index>.display.type%` | `%itemcomponent_mainhand:attribute_modifiers:0.display.type%`
-
+|ㅤ|ㅤ|
 
 
 ### value
@@ -67,6 +67,8 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:attribute_modifiers:all.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:all.display.value_plain%` | `%itemcomponent_mainhand:attribute_modifiers:all.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value_plain%`
 | `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_plain%` | `%itemcomponent_mainhand:attribute_modifiers:0.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value_plain%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:attribute_modifiers:all.display.value_minimessage%` | `%itemcomponent_mainhand:attribute_modifiers:all.display.value_minimessage%`
 | `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_minimessage%` | `%itemcomponent_mainhand:attribute_modifiers:0.display.value_minimessage%`
