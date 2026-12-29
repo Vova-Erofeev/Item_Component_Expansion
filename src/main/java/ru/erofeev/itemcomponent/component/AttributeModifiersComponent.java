@@ -70,15 +70,7 @@ public class AttributeModifiersComponent implements ComponentHandler {
 
     private boolean isValidEntryField(String subField) {
         return switch (subField) {
-            case "amount",
-                 "display.type",
-                 "display.value",
-                 "display.value_plain",
-                 "display.value_minimessage",
-                 "id",
-                 "operation",
-                 "slot",
-                 "type" -> true;
+            case "amount", "display.type", "display.value", "display.value_plain", "display.value_minimessage", "id", "operation", "slot", "type" -> true;
             default -> false;
         };
     }
