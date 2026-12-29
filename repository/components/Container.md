@@ -15,11 +15,15 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:container:all.amount%` | `%itemcomponent_mainhand:container:all.amount%`
 | `%itemcomponent_<slot>:container:<index>.amount%` | `%itemcomponent_mainhand:container:0.amount%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:container:all.id%` | `%itemcomponent_mainhand:container:all.id%`
 | `%itemcomponent_<slot>:container:<index>.id%` | `%itemcomponent_mainhand:container:0.id%`
-|ㅤ|ㅤ|
-| `%itemcomponent_<slot>:container%` <br> `%itemcomponent_<slot>:container:all.id_and_amount%` | `%itemcomponent_mainhand:container%` <br> `%itemcomponent_mainhand:container:all.id_and_amount%`
+
+| Placeholder | Example |
+|-|-|
+| `%itemcomponent_<slot>:container:all.id_and_amount%` | `%itemcomponent_mainhand:container:all.id_and_amount%`
 | `%itemcomponent_<slot>:container:<index>.id_and_amount%` | `%itemcomponent_mainhand:container:0.id_and_amount%`
 
 
