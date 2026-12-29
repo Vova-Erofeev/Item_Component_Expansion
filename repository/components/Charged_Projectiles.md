@@ -15,11 +15,15 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:charged_projectiles:all.amount%` | `%itemcomponent_mainhand:charged_projectiles:all.amount%`
 | `%itemcomponent_<slot>:charged_projectiles:<index>.amount%` | `%itemcomponent_mainhand:charged_projectiles:0.amount%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:charged_projectiles:all.id%` | `%itemcomponent_mainhand:charged_projectiles:all.id%`
 | `%itemcomponent_<slot>:charged_projectiles:<index>.id%` | `%itemcomponent_mainhand:charged_projectiles:0.id%`
-|ㅤ|ㅤ|
-| `%itemcomponent_<slot>:charged_projectiles%` <br> `%itemcomponent_<slot>:charged_projectiles:all.id_and_amount%` | `%itemcomponent_mainhand:charged_projectiles%` <br> `%itemcomponent_mainhand:charged_projectiles:all.id_and_amount%`
+
+| Placeholder | Example |
+|-|-|
+| `%itemcomponent_<slot>:charged_projectiles:all.id_and_amount%` | `%itemcomponent_mainhand:charged_projectiles:all.id_and_amount%`
 | `%itemcomponent_<slot>:charged_projectiles:<index>.id_and_amount%` | `%itemcomponent_mainhand:charged_projectiles:0.id_and_amount%`
 
 
