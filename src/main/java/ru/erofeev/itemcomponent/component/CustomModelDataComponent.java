@@ -24,13 +24,13 @@ public class CustomModelDataComponent implements ComponentHandler {
 
         return switch (field) {
             case "colors.all.hex" -> joinIndexedColors(cmd.colors(), "hex");
-            case "colors", "colors.all", "colors.all.rgb" -> joinIndexedColors(cmd.colors(), "rgb");
+            case "colors.all", "colors.all.rgb" -> joinIndexedColors(cmd.colors(), "rgb");
             case "colors.count" -> String.valueOf(cmd.colors().size());
-            case "flags", "flags.all" -> joinIndexedList(cmd.flags());
+            case "flags.all" -> joinIndexedList(cmd.flags());
             case "flags.count" -> String.valueOf(cmd.flags().size());
-            case "floats", "floats.all" -> joinIndexedList(cmd.floats());
+            case "floats.all" -> joinIndexedList(cmd.floats());
             case "floats.count" -> String.valueOf(cmd.floats().size());
-            case "strings", "strings.all" -> joinIndexedList(cmd.strings());
+            case "strings.all" -> joinIndexedList(cmd.strings());
             case "strings.count" -> String.valueOf(cmd.strings().size());
             default -> {
                 if (field.startsWith("colors.")) {
