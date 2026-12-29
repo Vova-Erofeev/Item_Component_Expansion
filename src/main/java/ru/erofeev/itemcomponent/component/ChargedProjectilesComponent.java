@@ -25,10 +25,6 @@ public class ChargedProjectilesComponent implements ComponentHandler {
 
         List<ItemStack> items = data.projectiles();
 
-        if (field.isEmpty()) {
-            field = "all.id_and_amount";
-        }
-
         if (field.equals("count")) {
             return String.valueOf(items.size());
         }
