@@ -37,10 +37,6 @@ public class BlockStateComponent implements ComponentHandler {
         BlockData blockData = data.createBlockData(blockType);
         Map<String, String> props = parseProperties(blockData.getAsString(true));
 
-        if (field.isEmpty()) {
-            field = "all.key_and_value";
-        }
-
         if (field.equals("count")) {
             return String.valueOf(props.size());
         }
