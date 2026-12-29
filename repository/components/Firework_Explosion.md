@@ -1,4 +1,4 @@
-# Component «Firework Explosion.md»
+# Component «Firework Explosion»
 For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#firework_explosion)
 
 | Placeholder | Example |
