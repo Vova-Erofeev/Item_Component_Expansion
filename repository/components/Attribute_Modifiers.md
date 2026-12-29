@@ -65,8 +65,8 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 ### display/value
 | Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:all.display.value_plain%` | `%itemcomponent_mainhand:attribute_modifiers:all.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value_plain%`
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_plain%` | `%itemcomponent_mainhand:attribute_modifiers:0.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value_plain%`
+| `%itemcomponent_<slot>:attribute_modifiers:all.display.value_plain%` | `%itemcomponent_mainhand:attribute_modifiers:all.display.value_plain%`
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_plain%` | `%itemcomponent_mainhand:attribute_modifiers:0.display.value_plain%`
 
 | Placeholder | Example |
 |-|-|
