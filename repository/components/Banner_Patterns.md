@@ -5,15 +5,15 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:banner_patterns:count%` | `%itemcomponent_mainhand:banner_patterns:count%`
 
-
-
-## color
 > [!IMPORTANT]
 > `<index>` - line number (numbering starts from `0`)
 
 > [!NOTE]
 > Instead of `<index>` can use `all`
 
+
+
+## color
 | Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:banner_patterns:all.color%` | `%itemcomponent_mainhand:banner_patterns:all.color%`
