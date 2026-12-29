@@ -17,8 +17,8 @@ import java.util.stream.IntStream;
 
 public class AttributeModifiersComponent implements ComponentHandler {
 
-    private static final PlainTextComponentSerializer PLAIN = PlainTextComponentSerializer.plainText();
     private static final MiniMessage MINI_MESSAGE = MiniMessage.miniMessage();
+    private static final PlainTextComponentSerializer PLAIN = PlainTextComponentSerializer.plainText();
 
     @Override
     public @NotNull String getName() {
@@ -70,7 +70,7 @@ public class AttributeModifiersComponent implements ComponentHandler {
 
     private boolean isValidEntryField(String subField) {
         return switch (subField) {
-            case "amount", "display.type", "display.value", "display.value_plain", "display.value_minimessage", "id", "operation", "slot", "type" -> true;
+            case "amount", "display.type", "display.value_plain", "display.value_minimessage", "id", "operation", "slot", "type" -> true;
             default -> false;
         };
     }
@@ -88,15 +88,15 @@ public class AttributeModifiersComponent implements ComponentHandler {
                 }
                 yield "default";
             }
-            case "display.value", "display.value_plain" -> {
-                if (display instanceof AttributeModifierDisplay.OverrideText override) {
-                    yield PLAIN.serialize(override.text());
-                }
-                yield "";
-            }
             case "display.value_minimessage" -> {
                 if (display instanceof AttributeModifierDisplay.OverrideText override) {
                     yield MINI_MESSAGE.serialize(override.text());
+                }
+                yield "";
+            }
+            case "display.value_plain" -> {
+                if (display instanceof AttributeModifierDisplay.OverrideText override) {
+                    yield PLAIN.serialize(override.text());
                 }
                 yield "";
             }
