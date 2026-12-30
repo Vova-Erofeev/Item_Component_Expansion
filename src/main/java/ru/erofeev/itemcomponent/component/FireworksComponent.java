@@ -74,7 +74,7 @@ public class FireworksComponent implements ComponentHandler {
 
     private boolean isValidExplosionField(String target) {
         return switch (target) {
-            case "colors", "colors.count", "fade_colors", "fade_colors.count", "has_trail", "has_twinkle", "shape" -> true;
+            case "colors.count", "fade_colors.count", "has_trail", "has_twinkle", "shape" -> true;
             default -> {
                 if (target.startsWith("colors.")) {
                     yield isValidColorSubField(target.substring("colors.".length()));
@@ -88,25 +88,18 @@ public class FireworksComponent implements ComponentHandler {
     }
 
     private boolean isValidColorSubField(String subField) {
-        if (subField.equals("all") || subField.equals("all.rgb")) {
+        if (subField.equals("all")) {
             return true;
         }
-        String[] parts = subField.split("\\.", 2);
         try {
-            if (Integer.parseInt(parts[0]) < 0) {
-                return false;
-            }
+            return Integer.parseInt(subField) >= 0;
         } catch (NumberFormatException e) {
             return false;
         }
-        return parts.length == 1 || parts[1].equals("rgb");
     }
 
     private String resolveSingleExplosion(FireworkEffect effect, String target) {
         switch (target) {
-            case "colors" -> {
-                return resolveColors(effect.getColors(), "all.rgb");
-            }
             case "colors.count" -> {
                 return String.valueOf(effect.getColors().size());
             }
@@ -115,9 +108,6 @@ public class FireworksComponent implements ComponentHandler {
             }
             case "has_twinkle" -> {
                 return String.valueOf(effect.hasFlicker());
-            }
-            case "fade_colors" -> {
-                return resolveColors(effect.getFadeColors(), "all.rgb");
             }
             case "fade_colors.count" -> {
                 return String.valueOf(effect.getFadeColors().size());
@@ -139,27 +129,16 @@ public class FireworksComponent implements ComponentHandler {
     }
 
     private String resolveColors(List<Color> colors, String subField) {
-        if (subField.equals("all") || subField.equals("all.rgb")) {
+        if (subField.equals("all")) {
             return joinColors(colors);
         }
 
-        String[] parts = subField.split("\\.", 2);
-        if (parts.length == 2 && !parts[1].equals("rgb")) {
-            return "";
-        }
-
-        int idx;
         try {
-            idx = Integer.parseInt(parts[0]);
+            int idx = Integer.parseInt(subField);
+            return (idx >= 0 && idx < colors.size()) ? String.valueOf(colors.get(idx).asRGB()) : "";
         } catch (NumberFormatException e) {
             return "";
         }
-
-        if (idx < 0 || idx >= colors.size()) {
-            return "";
-        }
-
-        return String.valueOf(colors.get(idx).asRGB());
     }
 
     private String joinColors(List<Color> colors) {
