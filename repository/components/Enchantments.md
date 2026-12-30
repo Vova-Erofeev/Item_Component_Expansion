@@ -8,7 +8,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 > [!TIP]
 > Enchantments can be entered in two ways:
 > - with a prefix. Example, `minecraft:power`
-> - with a prefix. Example, `power`
+> - without a prefix. Example, `power`
 
 > [!IMPORTANT]
 > `<index>` - line number (numbering starts from `0`)
