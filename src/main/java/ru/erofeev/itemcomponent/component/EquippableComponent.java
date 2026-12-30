@@ -28,7 +28,7 @@ public class EquippableComponent implements ComponentHandler {
         Equippable eq = item.getData(DataComponentTypes.EQUIPPABLE);
         if (eq == null) return "";
 
-        if (field.equals("allowed_entities") || field.equals("allowed_entities.all")) {
+        if (field.equals("allowed_entities.all")) {
             return formatAllowedEntities(eq.allowedEntities());
         }
         if (field.equals("allowed_entities.count")) {
