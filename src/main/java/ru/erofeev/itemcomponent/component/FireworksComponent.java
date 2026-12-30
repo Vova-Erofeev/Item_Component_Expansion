@@ -8,7 +8,6 @@ import org.bukkit.inventory.ItemStack;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
-import java.util.Locale;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
@@ -89,7 +88,7 @@ public class FireworksComponent implements ComponentHandler {
     }
 
     private boolean isValidColorSubField(String subField) {
-        if (subField.equals("all") || subField.equals("all.rgb") || subField.equals("all.hex")) {
+        if (subField.equals("all") || subField.equals("all.rgb")) {
             return true;
         }
         String[] parts = subField.split("\\.", 2);
@@ -100,7 +99,7 @@ public class FireworksComponent implements ComponentHandler {
         } catch (NumberFormatException e) {
             return false;
         }
-        return parts.length == 1 || parts[1].equals("rgb") || parts[1].equals("hex");
+        return parts.length == 1 || parts[1].equals("rgb");
     }
 
     private String resolveSingleExplosion(FireworkEffect effect, String target) {
@@ -141,13 +140,14 @@ public class FireworksComponent implements ComponentHandler {
 
     private String resolveColors(List<Color> colors, String subField) {
         if (subField.equals("all") || subField.equals("all.rgb")) {
-            return joinColors(colors, "rgb");
-        }
-        if (subField.equals("all.hex")) {
-            return joinColors(colors, "hex");
+            return joinColors(colors);
         }
 
         String[] parts = subField.split("\\.", 2);
+        if (parts.length == 2 && !parts[1].equals("rgb")) {
+            return "";
+        }
+
         int idx;
         try {
             idx = Integer.parseInt(parts[0]);
@@ -159,25 +159,16 @@ public class FireworksComponent implements ComponentHandler {
             return "";
         }
 
-        String format = parts.length == 2 ? parts[1] : "rgb";
-        return formatColor(colors.get(idx), format);
+        return String.valueOf(colors.get(idx).asRGB());
     }
 
-    private String joinColors(List<Color> colors, String format) {
+    private String joinColors(List<Color> colors) {
         if (colors.isEmpty()) {
             return "";
         }
         return IntStream.range(0, colors.size())
-                .mapToObj(i -> i + ": " + formatColor(colors.get(i), format))
+                .mapToObj(i -> i + ": " + colors.get(i).asRGB())
                 .collect(Collectors.joining("\n"));
-    }
-
-    private String formatColor(Color color, String format) {
-        return switch (format) {
-            case "hex" -> String.format(Locale.ROOT, "#%06X", (0xFFFFFF & color.asRGB()));
-            case "rgb" -> String.valueOf(color.asRGB());
-            default -> "";
-        };
     }
 
     private String formatShape(FireworkEffect.Type type) {
