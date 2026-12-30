@@ -42,10 +42,6 @@ public class EnchantmentsComponent implements ComponentHandler {
             return "";
         }
 
-        if (field.isEmpty()) {
-            field = "all.id_and_level";
-        }
-
         if (field.equals("count")) {
             return String.valueOf(enchants.size());
         }
