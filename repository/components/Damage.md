@@ -4,7 +4,15 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:damage%` | `%itemcomponent_mainhand:damage%`
+
+
+
+## Other
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:damage:percent%` | `%itemcomponent_mainhand:damage:percent%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:damage:remaining%` | `%itemcomponent_mainhand:damage:remaining%`
 | `%itemcomponent_<slot>:damage:remaining_percent%` | `%itemcomponent_mainhand:damage:remaining_percent%`
