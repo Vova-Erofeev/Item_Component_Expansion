@@ -14,18 +14,20 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | `%itemcomponent_<slot>:equippable:slot%` | `%itemcomponent_mainhand:equippable:slot%`
 | `%itemcomponent_<slot>:equippable:swappable%` | `%itemcomponent_mainhand:equippable:swappable%`
 
-
-
-## allowed_entities
 > [!IMPORTANT]
 > `<index>` - line number (numbering starts from `0`)
 
 > [!NOTE]
 > Instead of `<index>` can use `all`
 
+
+
+## allowed_entities
 | Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:equippable:allowed_entities.count%` | `%itemcomponent_mainhand:equippable:allowed_entities.count%`
-|ㅤ|ㅤ|
-| `%itemcomponent_<slot>:equippable:allowed_entities%` <br> `%itemcomponent_<slot>:equippable:allowed_entities.all%` | `%itemcomponent_mainhand:equippable:allowed_entities%` <br> `%itemcomponent_mainhand:equippable:allowed_entities.all%`
+
+| Placeholder | Example |
+|-|-|
+| `%itemcomponent_<slot>:equippable:allowed_entities.all%` | `%itemcomponent_mainhand:equippable:allowed_entities.all%`
 | `%itemcomponent_<slot>:equippable:allowed_entities.<index>%` | `%itemcomponent_mainhand:equippable:allowed_entities.0%`
