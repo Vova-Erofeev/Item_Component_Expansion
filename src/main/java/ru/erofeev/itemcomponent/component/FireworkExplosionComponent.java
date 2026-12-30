@@ -25,13 +25,13 @@ public class FireworkExplosionComponent implements ComponentHandler {
         }
 
         switch (field) {
-            case "colors", "colors.all", "colors.all.rgb" -> {
+            case "colors.all" -> {
                 return joinColors(effect.getColors());
             }
             case "colors.count" -> {
                 return String.valueOf(effect.getColors().size());
             }
-            case "fade_colors", "fade_colors.all", "fade_colors.all.rgb" -> {
+            case "fade_colors.all" -> {
                 return joinColors(effect.getFadeColors());
             }
             case "fade_colors.count" -> {
@@ -49,11 +49,11 @@ public class FireworkExplosionComponent implements ComponentHandler {
         }
 
         if (field.startsWith("colors.")) {
-            return resolveColorElement(effect.getColors(), field.substring("colors.".length()));
+            return getColorElement(effect.getColors(), field.substring("colors.".length()));
         }
 
         if (field.startsWith("fade_colors.")) {
-            return resolveColorElement(effect.getFadeColors(), field.substring("fade_colors.".length()));
+            return getColorElement(effect.getFadeColors(), field.substring("fade_colors.".length()));
         }
 
         return "";
@@ -78,23 +78,12 @@ public class FireworkExplosionComponent implements ComponentHandler {
                 .collect(Collectors.joining("\n"));
     }
 
-    private String resolveColorElement(List<Color> colors, String subField) {
-        String[] parts = subField.split("\\.", 2);
-        if (parts.length == 2 && !parts[1].equals("rgb")) {
-            return "";
-        }
-
-        int idx;
+    private String getColorElement(List<Color> colors, String indexStr) {
         try {
-            idx = Integer.parseInt(parts[0]);
+            int idx = Integer.parseInt(indexStr);
+            return (idx >= 0 && idx < colors.size()) ? String.valueOf(colors.get(idx).asRGB()) : "";
         } catch (NumberFormatException e) {
             return "";
         }
-
-        if (idx < 0 || idx >= colors.size()) {
-            return "";
-        }
-
-        return String.valueOf(colors.get(idx).asRGB());
     }
 }
