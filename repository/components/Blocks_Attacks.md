@@ -1,12 +1,6 @@
 # Component «Blocks Attacks»
 For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#blocks_attacks)
 
-> [!IMPORTANT]
-> `<index>` - line number (numbering starts from `0`)
-
-> [!NOTE]
-> Instead of `<index>` can use `all`
-
 | Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:blocks_attacks:block_delay_seconds%` | `%itemcomponent_mainhand:blocks_attacks:block_delay_seconds%`
@@ -14,6 +8,12 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | `%itemcomponent_<slot>:blocks_attacks:bypassed_by%` | `%itemcomponent_mainhand:blocks_attacks:bypassed_by%`
 | `%itemcomponent_<slot>:blocks_attacks:disable_cooldown_scale%` | `%itemcomponent_mainhand:blocks_attacks:disable_cooldown_scale%`
 | `%itemcomponent_<slot>:blocks_attacks:disable_sound%` | `%itemcomponent_mainhand:blocks_attacks:disable_sound%`
+
+> [!IMPORTANT]
+> `<index>` - line number (numbering starts from `0`)
+
+> [!NOTE]
+> Instead of `<index>` can use `all`
 
 
 
