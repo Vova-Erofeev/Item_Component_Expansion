@@ -30,7 +30,7 @@ public class DamageResistantComponent implements ComponentHandler {
         RegistryKeySet<DamageType> types = data.types();
 
         return switch (field) {
-            case "types", "types.all" -> formatTypes(types);
+            case "types.all" -> formatTypes(types);
             case "types.count" -> String.valueOf(extractTypes(types).size());
             default -> {
                 if (field.startsWith("types.")) {
