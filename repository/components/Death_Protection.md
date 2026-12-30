@@ -1,19 +1,21 @@
 # Component «Death Protection»
 For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#death_protection)
 
-
-
-## death_effects
 > [!IMPORTANT]
 > `<index>` - line number (numbering starts from `0`)
 
 > [!NOTE]
-> Instead of `<index>` can use `all`
+> Instead of `<index>`, `<index_1>` or `<index_2>` can use `all`
 
+
+
+## death_effects
 | Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.count%` | `%itemcomponent_mainhand:death_protection:death_effects.count%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.type%` | `%itemcomponent_mainhand:death_protection:death_effects.all.type%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index>.type%` | `%itemcomponent_mainhand:death_protection:death_effects.0.type%`
 
@@ -48,21 +50,22 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.count%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.count%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index>.effects.count%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.count%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.probability%` | `%itemcomponent_mainhand:death_protection:death_effects.all.probability%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index>.probability%` | `%itemcomponent_mainhand:death_protection:death_effects.0.probability%`
 
 
 
 **death_effects/type/apply_effects/ambient**
-> [!NOTE]
-> Instead of `<index_1>` and `<index_2>` can use `all`
-
 | Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.all.ambient%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.all.ambient%`
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.<index_2>.ambient%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.0.ambient%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.all.ambient%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.all.ambient%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.<index_2>.ambient%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.0.ambient%`
 
@@ -73,7 +76,9 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.all.amplifier%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.all.amplifier%`
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.<index_2>.amplifier%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.0.amplifier%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.all.amplifier%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.all.amplifier%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.<index_2>.amplifier%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.0.amplifier%`
 
@@ -84,7 +89,9 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.all.duration%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.all.duration%`
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.<index_2>.duration%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.0.duration%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.all.duration%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.all.duration%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.<index_2>.duration%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.0.duration%`
 
@@ -95,7 +102,9 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.all.id%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.all.id%`
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.<index_2>.id%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.0.id%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.all.id%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.all.id%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.<index_2>.id%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.0.id%`
 
@@ -106,7 +115,9 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.all.show_icon%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.all.show_icon%`
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.<index_2>.show_icon%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.0.show_icon%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.all.show_icon%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.all.show_icon%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.<index_2>.show_icon%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.0.show_icon%`
 
@@ -117,6 +128,8 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.all.show_particles%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.all.show_particles%`
 | `%itemcomponent_<slot>:death_protection:death_effects.all.effects.<index_2>.show_particles%` | `%itemcomponent_mainhand:death_protection:death_effects.all.effects.0.show_particles%`
-|ㅤ|ㅤ|
+
+| Placeholder | Example |
+|-|-|
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.all.show_particles%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.all.show_particles%`
 | `%itemcomponent_<slot>:death_protection:death_effects.<index_1>.effects.<index_2>.show_particles%` | `%itemcomponent_mainhand:death_protection:death_effects.0.effects.0.show_particles%`
