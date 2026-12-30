@@ -16,11 +16,8 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 
 | Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:custom_model_data:colors.all.hex%` | `%itemcomponent_mainhand:custom_model_data:colors.all.hex%`
-| `%itemcomponent_<slot>:custom_model_data:colors.<index>.hex%` | `%itemcomponent_mainhand:custom_model_data:colors.0.hex%`
-|ㅤ|ㅤ|
-| `%itemcomponent_<slot>:custom_model_data:colors.all%` <br> `%itemcomponent_<slot>:custom_model_data:colors.all.rgb%` | `%itemcomponent_mainhand:custom_model_data:colors.all%` <br> `%itemcomponent_mainhand:custom_model_data:colors.all.rgb%`
-| `%itemcomponent_<slot>:custom_model_data:colors.<index>%` <br> `%itemcomponent_<slot>:custom_model_data:colors.<index>.rgb%` | `%itemcomponent_mainhand:custom_model_data:colors.0%` <br> `%itemcomponent_mainhand:custom_model_data:colors.0.rgb%`
+| `%itemcomponent_<slot>:custom_model_data:colors.all%` | `%itemcomponent_mainhand:custom_model_data:colors.all%`
+| `%itemcomponent_<slot>:custom_model_data:colors.<index>%` | `%itemcomponent_mainhand:custom_model_data:colors.0%`
 
 
 
