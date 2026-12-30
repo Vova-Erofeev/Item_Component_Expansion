@@ -25,20 +25,14 @@ public class FireworkExplosionComponent implements ComponentHandler {
         }
 
         switch (field) {
-            case "colors.all.hex" -> {
-                return joinColors(effect.getColors(), "hex");
-            }
             case "colors", "colors.all", "colors.all.rgb" -> {
-                return joinColors(effect.getColors(), "rgb");
+                return joinColors(effect.getColors());
             }
             case "colors.count" -> {
                 return String.valueOf(effect.getColors().size());
             }
-            case "fade_colors.all.hex" -> {
-                return joinColors(effect.getFadeColors(), "hex");
-            }
             case "fade_colors", "fade_colors.all", "fade_colors.all.rgb" -> {
-                return joinColors(effect.getFadeColors(), "rgb");
+                return joinColors(effect.getFadeColors());
             }
             case "fade_colors.count" -> {
                 return String.valueOf(effect.getFadeColors().size());
@@ -75,35 +69,32 @@ public class FireworkExplosionComponent implements ComponentHandler {
         };
     }
 
-    private String joinColors(List<Color> colors, String format) {
+    private String joinColors(List<Color> colors) {
         if (colors.isEmpty()) {
             return "";
         }
         return IntStream.range(0, colors.size())
-                .mapToObj(i -> i + ": " + formatColor(colors.get(i), format))
+                .mapToObj(i -> i + ": " + colors.get(i).asRGB())
                 .collect(Collectors.joining("\n"));
     }
 
     private String resolveColorElement(List<Color> colors, String subField) {
         String[] parts = subField.split("\\.", 2);
+        if (parts.length == 2 && !parts[1].equals("rgb")) {
+            return "";
+        }
+
         int idx;
         try {
             idx = Integer.parseInt(parts[0]);
         } catch (NumberFormatException e) {
             return "";
         }
+
         if (idx < 0 || idx >= colors.size()) {
             return "";
         }
-        String format = parts.length == 2 ? parts[1] : "rgb";
-        return formatColor(colors.get(idx), format);
-    }
 
-    private String formatColor(Color color, String format) {
-        return switch (format) {
-            case "hex" -> String.format("#%06X", (0xFFFFFF & color.asRGB()));
-            case "rgb" -> String.valueOf(color.asRGB());
-            default -> "";
-        };
+        return String.valueOf(colors.get(idx).asRGB());
     }
 }
