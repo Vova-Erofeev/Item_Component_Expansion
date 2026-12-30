@@ -22,8 +22,8 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 
 | Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:firework_explosion:colors%` <br> `%itemcomponent_<slot>:firework_explosion:colors.all%` <br> `%itemcomponent_<slot>:firework_explosion:colors.all.rgb%` | `%itemcomponent_mainhand:firework_explosion:colors%` <br> `%itemcomponent_mainhand:firework_explosion:colors.all%` <br> `%itemcomponent_mainhand:firework_explosion:colors.all.rgb%`
-| `%itemcomponent_<slot>:firework_explosion:colors.<index>%` <br> `%itemcomponent_<slot>:firework_explosion:colors.<index>.rgb%` | `%itemcomponent_mainhand:firework_explosion:colors.0%` <br> `%itemcomponent_mainhand:firework_explosion:colors.0.rgb%`
+| `%itemcomponent_<slot>:firework_explosion:colors.all%` | `%itemcomponent_mainhand:firework_explosion:colors.all%`
+| `%itemcomponent_<slot>:firework_explosion:colors.<index>%` | `%itemcomponent_mainhand:firework_explosion:colors.0%`
 
 
 
@@ -34,5 +34,5 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 
 | Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:firework_explosion:fade_colors%` <br> `%itemcomponent_<slot>:firework_explosion:fade_colors.all%` <br> `%itemcomponent_<slot>:firework_explosion:fade_colors.all.rgb%` | `%itemcomponent_mainhand:firework_explosion:fade_colors%` <br> `%itemcomponent_mainhand:firework_explosion:fade_colors.all%` <br> `%itemcomponent_mainhand:firework_explosion:fade_colors.all.rgb%`
-| `%itemcomponent_<slot>:firework_explosion:fade_colors.<index>%` <br> `%itemcomponent_<slot>:firework_explosion:fade_colors.<index>.rgb%` | `%itemcomponent_mainhand:firework_explosion:fade_colors.0%` <br> `%itemcomponent_mainhand:firework_explosion:fade_colors.0.rgb%`
+| `%itemcomponent_<slot>:firework_explosion:fade_colors.all%` | `%itemcomponent_mainhand:firework_explosion:fade_colors.all%`
+| `%itemcomponent_<slot>:firework_explosion:fade_colors.<index>%` | `%itemcomponent_mainhand:firework_explosion:fade_colors.0%`
