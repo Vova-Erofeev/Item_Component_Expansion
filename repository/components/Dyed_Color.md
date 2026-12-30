@@ -3,6 +3,4 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 
 | Placeholder | Example |
 |-|-|
-| `%itemcomponent_<slot>:dyed_color%` <br> `%itemcomponent_<slot>:dyed_color:rgb%` | `%itemcomponent_mainhand:dyed_color%` <br> `%itemcomponent_mainhand:dyed_color:rgb%`
-|ㅤ|ㅤ|
-| `%itemcomponent_<slot>:dyed_color:hex%` | `%itemcomponent_mainhand:dyed_color:hex%`
+| `%itemcomponent_<slot>:dyed_color%` | `%itemcomponent_mainhand:dyed_color%`
