@@ -23,8 +23,7 @@ public class CustomModelDataComponent implements ComponentHandler {
         if (cmd == null) return "";
 
         return switch (field) {
-            case "colors.all.hex" -> joinIndexedColors(cmd.colors(), "hex");
-            case "colors.all", "colors.all.rgb" -> joinIndexedColors(cmd.colors(), "rgb");
+            case "colors.all" -> joinIndexedColors(cmd.colors());
             case "colors.count" -> String.valueOf(cmd.colors().size());
             case "flags.all" -> joinIndexedList(cmd.flags());
             case "flags.count" -> String.valueOf(cmd.flags().size());
@@ -34,7 +33,7 @@ public class CustomModelDataComponent implements ComponentHandler {
             case "strings.count" -> String.valueOf(cmd.strings().size());
             default -> {
                 if (field.startsWith("colors.")) {
-                    yield resolveColorElement(cmd.colors(), field.substring("colors.".length()));
+                    yield getColorElement(cmd.colors(), field.substring("colors.".length()));
                 }
                 if (field.startsWith("flags.")) {
                     yield getListElement(cmd.flags(), field.substring("flags.".length()));
@@ -50,38 +49,22 @@ public class CustomModelDataComponent implements ComponentHandler {
         };
     }
 
-    private String resolveColorElement(List<Color> colors, String subField) {
-        String[] parts = subField.split("\\.", 2);
-        int idx;
-        try {
-            idx = Integer.parseInt(parts[0]);
-        } catch (NumberFormatException e) {
-            return "";
-        }
-
-        if (idx < 0 || idx >= colors.size()) {
-            return "";
-        }
-
-        String format = parts.length == 2 ? parts[1] : "rgb";
-        return formatColor(colors.get(idx), format);
-    }
-
-    private String joinIndexedColors(List<Color> colors, String format) {
+    private String joinIndexedColors(List<Color> colors) {
         if (colors.isEmpty()) {
             return "";
         }
         return IntStream.range(0, colors.size())
-                .mapToObj(i -> i + ": " + formatColor(colors.get(i), format))
+                .mapToObj(i -> i + ": " + colors.get(i).asRGB())
                 .collect(Collectors.joining("\n"));
     }
 
-    private String formatColor(Color color, String format) {
-        return switch (format) {
-            case "hex" -> String.format("#%06X", (0xFFFFFF & color.asRGB()));
-            case "rgb" -> String.valueOf(color.asRGB());
-            default -> "";
-        };
+    private String getColorElement(List<Color> colors, String indexStr) {
+        try {
+            int idx = Integer.parseInt(indexStr);
+            return (idx >= 0 && idx < colors.size()) ? String.valueOf(colors.get(idx).asRGB()) : "";
+        } catch (NumberFormatException e) {
+            return "";
+        }
     }
 
     private String joinIndexedList(List<?> list) {
