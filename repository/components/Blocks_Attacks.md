@@ -11,16 +11,16 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 
 
 
+## damage_reductions
+| Placeholder | Example |
+|-|-|
+| `%itemcomponent_<slot>:blocks_attacks:damage_reductions.count%` | `%itemcomponent_mainhand:blocks_attacks:damage_reductions.count%`
+
+
+
 ## item_damage
 | Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:blocks_attacks:item_damage.base%` | `%itemcomponent_mainhand:blocks_attacks:item_damage.base%`
 | `%itemcomponent_<slot>:blocks_attacks:item_damage.factor%` | `%itemcomponent_mainhand:blocks_attacks:item_damage.factor%`
 | `%itemcomponent_<slot>:blocks_attacks:item_damage.threshold%` | `%itemcomponent_mainhand:blocks_attacks:item_damage.threshold%`
-
-
-
-## damage_reductions
-| Placeholder | Example |
-|-|-|
-| `%itemcomponent_<slot>:blocks_attacks:damage_reductions.count%` | `%itemcomponent_mainhand:blocks_attacks:damage_reductions.count%`
