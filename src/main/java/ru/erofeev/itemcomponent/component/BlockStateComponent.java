@@ -7,13 +7,9 @@ import org.bukkit.block.data.BlockData;
 import org.bukkit.inventory.ItemStack;
 import org.jetbrains.annotations.NotNull;
 
-import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedHashMap;
-import java.util.List;
 import java.util.Map;
-import java.util.stream.Collectors;
-import java.util.stream.IntStream;
 
 public class BlockStateComponent implements ComponentHandler {
 
@@ -51,36 +47,7 @@ public class BlockStateComponent implements ComponentHandler {
             return props.getOrDefault(key, "");
         }
 
-        String[] parts = field.split("\\.", 2);
-        if (parts.length < 2) {
-            return "";
-        }
-
-        List<Map.Entry<String, String>> entries = new ArrayList<>(props.entrySet());
-
-        if (parts[0].equals("all")) {
-            String target = parts[1];
-            if (!isValidTarget(target) || entries.isEmpty()) {
-                return "";
-            }
-            String separator = target.equals("key_and_value") ? ". " : ": ";
-            return IntStream.range(0, entries.size())
-                    .mapToObj(i -> i + separator + resolveEntry(entries.get(i), target))
-                    .collect(Collectors.joining("\n"));
-        }
-
-        int index;
-        try {
-            index = Integer.parseInt(parts[0]);
-        } catch (NumberFormatException e) {
-            return "";
-        }
-
-        if (index < 0 || index >= entries.size()) {
-            return "";
-        }
-
-        return resolveEntry(entries.get(index), parts[1]);
+        return "";
     }
 
     private Map<String, String> parseProperties(String blockDataString) {
@@ -99,18 +66,5 @@ public class BlockStateComponent implements ComponentHandler {
             }
         }
         return map;
-    }
-
-    private boolean isValidTarget(String target) {
-        return target.equals("key") || target.equals("key_and_value") || target.equals("value");
-    }
-
-    private String resolveEntry(Map.Entry<String, String> entry, String field) {
-        return switch (field) {
-            case "key" -> entry.getKey();
-            case "key_and_value" -> entry.getKey() + ": \"" + entry.getValue() + "\"";
-            case "value" -> entry.getValue();
-            default -> "";
-        };
     }
 }
