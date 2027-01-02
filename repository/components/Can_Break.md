@@ -1,5 +1,4 @@
 # Component «Can Break»
-For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#can_break)
 
 | Placeholder | Example |
 |-|-|
