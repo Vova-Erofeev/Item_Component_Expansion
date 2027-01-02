@@ -5,10 +5,6 @@ import io.papermc.paper.datacomponent.item.BundleContents;
 import org.bukkit.inventory.ItemStack;
 import org.jetbrains.annotations.NotNull;
 
-import java.util.List;
-import java.util.stream.Collectors;
-import java.util.stream.IntStream;
-
 public class BundleContentsComponent implements ComponentHandler {
 
     @Override
@@ -23,59 +19,48 @@ public class BundleContentsComponent implements ComponentHandler {
             return "";
         }
 
-        List<ItemStack> items = data.contents();
-
-        if (field.equals("count")) {
-            return String.valueOf(items.size());
-        }
-
-        if (field.equals("total_amount")) {
-            int total = items.stream().mapToInt(ItemStack::getAmount).sum();
-            return String.valueOf(total);
-        }
-
-        String[] parts = field.split("\\.", 2);
-        if (parts.length < 2) {
-            return "";
-        }
-
-        String target = parts[1];
-
-        if (parts[0].equals("all")) {
-            if (!isValidTarget(target) || items.isEmpty()) {
-                return "";
-            }
-            String separator = target.equals("id_and_amount") ? ". " : ": ";
-            return IntStream.range(0, items.size())
-                    .mapToObj(i -> i + separator + resolveEntry(items.get(i), target))
-                    .collect(Collectors.joining("\n"));
-        }
-
-        int index;
-        try {
-            index = Integer.parseInt(parts[0]);
-        } catch (NumberFormatException e) {
-            return "";
-        }
-
-        if (index < 0 || index >= items.size()) {
-            return "";
-        }
-
-        return resolveEntry(items.get(index), target);
-    }
-
-    private boolean isValidTarget(String target) {
-        return target.equals("amount") || target.equals("id") || target.equals("id_and_amount");
-    }
-
-    private String resolveEntry(ItemStack stack, String field) {
-        String id = stack.getType().key().asString();
         return switch (field) {
-            case "amount" -> String.valueOf(stack.getAmount());
-            case "id" -> id;
-            case "id_and_amount" -> "\"" + id + "\": " + stack.getAmount();
+            case "count" -> String.valueOf(data.contents().size());
+            case "percent" -> String.valueOf(calculateUsedPercent(data));
+            case "remaining" -> String.valueOf(Math.max(0, 64 - calculateUsedWeight(data)));
+            case "remaining_percent" -> String.valueOf(Math.max(0, 100 - calculateUsedPercent(data)));
+            case "total_amount" -> String.valueOf(
+                    data.contents().stream().mapToInt(ItemStack::getAmount).sum()
+            );
+            case "weight" -> String.valueOf(calculateUsedWeight(data));
             default -> "";
         };
+    }
+
+    private long calculateUsedWeight(BundleContents data) {
+        double fraction = calculateUsedFraction(data);
+        return Math.min(64, Math.max(0, Math.round(fraction * 64.0)));
+    }
+
+    private long calculateUsedPercent(BundleContents data) {
+        double fraction = calculateUsedFraction(data);
+        return Math.min(100, Math.max(0, Math.round(fraction * 100.0)));
+    }
+
+    private double calculateUsedFraction(BundleContents data) {
+        double totalFraction = 0.0;
+        for (ItemStack stack : data.contents()) {
+            totalFraction += getItemFraction(stack) * stack.getAmount();
+        }
+        return totalFraction;
+    }
+
+    private double getItemFraction(ItemStack stack) {
+        BundleContents nested = stack.getData(DataComponentTypes.BUNDLE_CONTENTS);
+        if (nested != null) {
+            return (1.0 / 16.0) + calculateUsedFraction(nested);
+        }
+
+        Integer customMaxStack = stack.getData(DataComponentTypes.MAX_STACK_SIZE);
+        int maxStack = (customMaxStack != null && customMaxStack > 0)
+                ? customMaxStack
+                : Math.max(1, stack.getMaxStackSize());
+
+        return 1.0 / maxStack;
     }
 }
